@@ -14,5 +14,4 @@ Most of bill counters have counterfeit detection measures including ultraviolet 
 ## Working
 The note counting machine works on the principle on the breadth of the bundle of currency and there in an roller that has rods in an continuous pattern and the roller moves these rods with the particular speed. The speed remains constant, these rollers moves on the bundle of currency and just move out the single currency one by one at constant and high speed and there is an transducers which detect that how many single currency has passed out in front of it.  
 
-
-
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlLwHpqPlCksDaz6_WeRs4-baJ0zsg7DU5IDMkU7kUnH8lCCs6&s)
