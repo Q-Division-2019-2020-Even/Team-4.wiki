@@ -19,7 +19,9 @@ Currency counters are commonly used in vending machines to determine what amount
 In some modern automated teller machines, currency counters allow for cash deposits without envelopes, since they can identify which bills have been inserted instead of just how many. The user is given the chance to review the automatic counter's idea of the quantity and kinds of the inserted banknotes before the deposit is complete.
 
 ![](https://i.ytimg.com/vi/JhXgbFfR34k/maxresdefault.jpg) 
-![](https://i.ytimg.com/vi/tMcAC7YrXq4/maxresdefault.jpg) ![](https://www.playembedded.org/blog/wp-content/uploads/2016/04/art004_demo01_IRsensor_counter-300x169.jpg![](https://www.playembedded.org/blog/wp-content/uploads/2016/04/An-object-counter-using-an-IR-sensor-and-Arduino-1024x576.jpg)
+![](https://i.ytimg.com/vi/tMcAC7YrXq4/maxresdefault.jpg) ![](https://www.playembedded.org/blog/wp-content/uploads/2016/04/art004_demo01_IRsensor_counter-300x169.jpg![](https://www.playembedded.org/blog/wp-content/uploads/2016/04/An-object-counter-using-an-IR-sensor-and-Arduino-1024x576.jpg)![](https://i.ytimg.com/vi/JhXgbFfR34k/maxresdefault.jpg) 
+![](https://i.ytimg.com/vi/tMcAC7YrXq4/maxresdefault.jpg) ![](https://www.playembedded.org/blog/wp-content/uploads/2016/04/art004_demo01_IRsensor_counter-300x169.jpg)![](https://www.playembedded.org/blog/wp-content/uploads/2016/04/An-object-counter-using-an-IR-sensor-and-Arduino-1024x576.jpg)
+
 
 PIGGY BANK
 
