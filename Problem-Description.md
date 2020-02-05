@@ -31,6 +31,7 @@ A company that manufactures piggy bank wishes to make smart piggy bank.
 |4.|Machine should store 100 notes inside.|
 ## Establish Functions
 |Sl.No|Functions|
+|-|-|
 |1.|detection of the note.|
 |2.|counting the number of notes.| 
 |3.|Display the total amount after counting.|
