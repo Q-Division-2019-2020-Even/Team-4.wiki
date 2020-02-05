@@ -26,7 +26,7 @@ A company that manufactures piggy bank wishes to make smart piggy bank.
 ## Identifying the constraints
 |Sl.No|Constraints|
 |-|-|
-|1.|Budget is Rs2000|
+|1.|Budget is Rs4000|
 |2.|Dimension 50cmX30cm box|
 |3.|Machine should work with 30 notes/insertion.|
 |4.|Machine should work for atleast 1 hour continously.|
