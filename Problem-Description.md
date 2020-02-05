@@ -23,11 +23,10 @@ A company that manufactures piggy bank wishes to make smart piggy bank.
 |5.|The money inside need a manual lock system.|
 |6.|Money should be stacked properly.|
 ## Identifying the constraints
-|Sl.No|Constraints|
+|Sl. No|Constraints|
 |-|-|
-|1.|Budget is Rs4000|
-|2.|Dimension 1.5 cubic feet box|
-
+|1.|Budget is Rs4000.|
+|2.|Dimension 1.5 cubic feet box.|
 |3.|Machine should work for atleast for 3 hours.|
 |4.|Machine should store 100 notes inside.|
 ## Establish Functions
