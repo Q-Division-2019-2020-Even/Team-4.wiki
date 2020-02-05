@@ -9,11 +9,10 @@ A company that manufactures piggy bank wishes to make smart piggy bank.
 |3.|What mode of currency do you want work it with?|Only on notes.|OBJECTIVE|
 |4.|Do you wish to take it with you to places you go?|it should be portable|OBJECTIVE|
 |5.|What is your budget?|I can settle for a maximum of Rs.4000|CONSTRAINT|
-|6.|What size do you prefer?|A 35cmx25cm box|CONSTRAINT|
-|7.|How much notes do you have to count?|30 notes per insertion will do|CONSTRAINT|
-|8.|Do you want to store money in this?|should be able to store the money in it|FUNCTION|
-|9.|You also want to count all types of notes,right?|I would like the notes to be counted.|FUNCTION|
-|10.|How do you like to display after counting?|I would like to display the sum of amount.|FUNCTION|
+|6.|What size do you prefer?|1.5 cubic feet.|CONSTRAINT|
+|7.|Do you want to store money in this?|should be able to store the money in it|FUNCTION|
+|8.|You also want to count all types of notes,right?|I would like the notes to be counted.|FUNCTION|
+|9.|How do you like to display after counting?|I would like to display the sum of amount.|FUNCTION|
 ## Identifying the objectives
 |Sl.No|Objectives|
 |-|-|
@@ -46,4 +45,4 @@ A company that manufactures piggy bank wishes to make smart piggy bank.
 |11.|ON/OFF Indicator|
 |12.|Detect the storing limit if it's filled.|
 ## PROBLEM DEFINITION
-A company that manufactures piggy bank wishes to make a smart piggy bank which needs to be safe in which stored money should not be visible.The money should be accessible by a manual lock.It only counts notes.The affordable amount is Rs4000 and a measurement of 35cmX25cm box.It can store upto 100 notes and can count 30 notes per insertion.This piggy bank should atleast work for 15 minutes continuously.It should count and store the notes and should be able to display the total amount after counting.There should be a provision to enter the notes as well as detect different types of notes.The power should be indicated with ON/OFF state.Detection of filled storage limit should also be indicated to the user.
+A company that manufactures piggy bank wishes to make a smart piggy bank which needs to be safe in which stored money should not be visible.The money should be accessible by a manual lock.It only counts notes.The affordable amount is Rs4000 and a measurement of 1.5 cubic feet box.This piggy bank should at least work for 3 hours.It should count and store the notes and should be able to display the total amount after counting.There should be a provision to enter the notes as well as detect different types of notes.The power should be indicated with ON/OFF state.Detection of filled storage limit should also be indicated to the user.
