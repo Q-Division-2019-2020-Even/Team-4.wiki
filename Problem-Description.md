@@ -8,7 +8,7 @@ A company that manufactures piggy bank wishes to make smart piggy bank.
 |2.|Where will you keep it?|It will be kept in the office so that it should be safe.|OBJECTIVE|
 |3.|What mode of currency do you want work it with?|Only on notes.|OBJECTIVE|
 |4.|Do you wish to take it with you to places you go?|Yeah,I would like it portable.|OBJECTIVE|
-|5.|What is your budget?|I can settle for a maximum of Rs.2000|CONSTRAINT|
+|5.|What is your budget?|I can settle for a maximum of Rs.4000|CONSTRAINT|
 |6.|What size do you prefer?|A 50cmX30cm box|CONSTRAINT|
 |7.|How much notes do you have to count?|30 notes per insertion will do|CONSTRAINT|
 |8.|Do you want to store money in this?|Yeah,i want to store notes inside this.|FUNCTION|
