@@ -7,11 +7,11 @@ A company that manufactures piggy bank wishes to make smart piggy bank.
 |1.|What do you want to do with the piggy bank?|We want a automatic note counting piggy bank.|OBJECTIVE|
 |2.|Where will you keep it?|It will be kept in the office so that it should be safe.|OBJECTIVE|
 |3.|What mode of currency do you want work it with?|Only on notes.|OBJECTIVE|
-|4.|Do you wish to take it with you to places you go?|Yeah,I would like it portable.|OBJECTIVE|
+|4.|Do you wish to take it with you to places you go?|it should be portable|OBJECTIVE|
 |5.|What is your budget?|I can settle for a maximum of Rs.4000|CONSTRAINT|
-|6.|What size do you prefer?|A 35cmX25cm box|CONSTRAINT|
+|6.|What size do you prefer?|A 35cmx25cm box|CONSTRAINT|
 |7.|How much notes do you have to count?|30 notes per insertion will do|CONSTRAINT|
-|8.|Do you want to store money in this?|Yeah,i want to store notes inside this.|FUNCTION|
+|8.|Do you want to store money in this?|should be able to store the money in it|FUNCTION|
 |9.|You also want to count all types of notes,right?|I would like the notes to be counted.|FUNCTION|
 |10.|How do you like to display after counting?|I would like to display the sum of amount.|FUNCTION|
 ## Identifying the objectives
@@ -27,19 +27,18 @@ A company that manufactures piggy bank wishes to make smart piggy bank.
 |Sl.No|Constraints|
 |-|-|
 |1.|Budget is Rs4000|
-|2.|Dimension 35cmX25cm box|
-|3.|Machine should work with 30 notes/insertion.|
-|4.|Machine should work for atleast 15 minutes continously.|
-|5.|Machine should store 100 notes inside.|
+|2.|Dimension 1.5 cubic feet box|
+
+|3.|Machine should work for atleast for 3 hours.|
+|4.|Machine should store 100 notes inside.|
 ## Establish Functions
 |Sl.No|Functions|
-|-|-|
-|1.|Notes are stored safely|
-|2.|Notes are counted correctly|
+|1.|detection of the note.|
+|2.|counting the number of notes.| 
 |3.|Display the total amount after counting.|
 |4.|Hold the note.|
 |5.|Provision of inserting notes.|
-|6.|Detect the note.|
+|6.|take one note at a time.|
 |7.|Stack the notes.|
 |8.|Display the total amount.|
 |9.|Power Supply.|
