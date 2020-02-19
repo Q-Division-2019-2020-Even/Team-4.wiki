@@ -27,6 +27,6 @@
 |COST|5|Use of minimal devices|
 |USE OF STANDARD PARTS|2|Roller storage motors and cardboard used|
 |NOTIFICATION|4|The life expectancy is lesser.|
-|STORAGE|6|Storage indiactor better than the reference.|
+|STORAGE|6|Storage indicator better than the reference.|
 
 
