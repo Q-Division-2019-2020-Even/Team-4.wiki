@@ -1,11 +1,11 @@
 |OBJECTIVES|WEIGHTAGE|JUSTIFICATION|
 |-|-|-|
-|SAFETY|8||
-|PORTABILITY|6||
-|COST|5||
-|USE OF STANDARD PARTS|2||
-|NOTIFICATION|4||
-|STORAGE|6||
+|SAFETY|8|Safer as the roller is placed lower and locked|
+|PORTABILITY|6|As the shape is very basic cuboid.Comfortable to hold and use|
+|COST|5|Slightly costlier than reference|
+|USE OF STANDARD PARTS|2|Rollers springs and DC motor used.|
+|NOTIFICATION|4|LED glowing better than buzzer and Digital display which is more reliable.|
+|STORAGE|6|Placed very safe and in properly stacked in limited space.|
 **DESIGN 2**
 |OBJECTIVES|WEIGHTAGE|JUSTIFICATION|
 |-|-|-|
@@ -18,11 +18,11 @@
 **DESIGN 3**
 |OBJECTIVES|WEIGHTAGE|JUSTIFICATION|
 |-|-|-|
-|SAFETY|8||
-|PORTABILITY|6||
-|COST|5||
-|USE OF STANDARD PARTS|2||
-|NOTIFICATION|4||
-|STORAGE|6||
+|SAFETY|8|A little bit improvement in the positioning of rollers and motors|
+|PORTABILITY|6|As same as the reference.|
+|COST|5|Use of minimal devices|
+|USE OF STANDARD PARTS|2|Roller storage motors and cardboard used|
+|NOTIFICATION|4|The life expectancy is lesser.|
+|STORAGE|6|Storage indiactor better than the reference.|
 
 
