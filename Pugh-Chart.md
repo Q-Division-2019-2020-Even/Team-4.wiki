@@ -8,6 +8,7 @@
 |STORAGE|6|Placed very safe and in properly stacked in limited space.|
 **DESIGN 2**
 |OBJECTIVES|WEIGHTAGE|JUSTIFICATION|
+|-|-|-|
 |SAFETY|8|DATUM|
 |PORTABILITY|6|DATUM|
 |COST|5|DATUM|
