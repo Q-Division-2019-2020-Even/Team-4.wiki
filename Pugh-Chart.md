@@ -6,7 +6,9 @@
 |USE OF STANDARD PARTS|2|Rollers springs and DC motor used.|
 |NOTIFICATION|4|LED glowing better than buzzer and Digital display which is more reliable.|
 |STORAGE|6|Placed very safe and in properly stacked in limited space.|
+
 **DESIGN 2**
+
 |OBJECTIVES|WEIGHTAGE|JUSTIFICATION|
 |-|-|-|
 |SAFETY|8|DATUM|
@@ -15,7 +17,9 @@
 |USE OF STANDARD PARTS|2|DATUM|
 |NOTIFICATION|4|DATUM|
 |STORAGE|6|DATUM|
+
 **DESIGN 3**
+
 |OBJECTIVES|WEIGHTAGE|JUSTIFICATION|
 |-|-|-|
 |SAFETY|8|A little bit improvement in the positioning of rollers and motors|
