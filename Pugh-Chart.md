@@ -7,9 +7,9 @@
 |USE OF STANDARD PARTS|2|++|DATUM|+|
 |NOTIFICATION AND DISPLAY|4|++|DATUM|+|
 |STORAGE|6|+|DATUM|+|
-|(+)SCORE|||||
-|(-)SCORE|||||
-|TOTAL||||||
+|(+)SCORE||46||26|
+|(-)SCORE||5||5|
+|TOTAL||39||19|
 
 
 
